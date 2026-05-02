@@ -60,7 +60,7 @@ const AiMessage = ({ response }) => (
         ))}
       </ul>
     )}
-
+// NOTE: Safe because content is controlled static data (not user input)
     {/* Example box */}
     {response.example && (
       <div className="mt-3 p-3 rounded-lg bg-slate-900/60 border border-slate-700/30 text-xs text-slate-400 leading-relaxed">
