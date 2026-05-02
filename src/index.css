@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Global resets & base ─────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: #0f172a;
+  color: #f1f5f9;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Custom scrollbar ──────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #1e293b;
+}
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3b6d11;
+}
+
+/* ── Utility: percentage bar animation ─────────────────── */
+/* Used by Simulator — CSS custom property drives the width */
+.bar-animated {
+  transition: width 0.9s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ── Chat message prose styles ─────────────────────────── */
+.chat-prose strong {
+  color: #97c459;
+  font-weight: 600;
+}
+
+.chat-prose ul {
+  padding-left: 1.2rem;
+  margin-top: 0.4rem;
+}
+
+.chat-prose ul li {
+  list-style: disc;
+  margin-bottom: 0.2rem;
+}
